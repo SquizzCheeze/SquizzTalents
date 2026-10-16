@@ -1,4 +1,4 @@
-## Interface: 120100, 120105
+## Interface: 120105
 ## Title: SquizzTalents
 ## Notes: Talent loadout manager with content-aware reminders. /sqt
 ## Author: Squizz
