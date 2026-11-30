@@ -19,6 +19,9 @@ ns.Welcome = Welcome
 -- ADD A NEW ENTRY AS PART OF RELEASING. A version with no entry still shows
 -- the update window, just without bullets.
 local RELEASE_NOTES = {
+    ["1.3"] = {
+        "Ready for patch 12.1.7.",
+    },
     ["1.2"] = {
         "Builds for individual raid bosses: target a boss (or wipe on it), right-click a build and choose "
             .. "Use for > Boss. The boss's build beats the raid's, and the reminder offers it on a ready check, "
