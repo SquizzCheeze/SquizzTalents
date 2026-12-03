@@ -296,9 +296,7 @@ the Actions tab shows `CurseForge ID: 1705647 [token set]`.
    `git tag -a vX.Y -m "VX.Y"` and `git push origin vX.Y`. Annotated tags only —
    the packager ignores lightweight ones.
 
-`## Interface: 120100, 120105` (12.1.0 live and 12.1.5). 12.1.5 is declared but
-untested; nothing here touches the APIs 12.1.5 changes (aura containers, damage
-meter).
+`## Interface: 120107` (retail 12.1.7 only; 12.1.5 was dropped 2026-12-03).
 
 `.pkgmeta` excludes `.github`, `.luacheckrc`, `CLAUDE.md`, `README.md` and other dev
 files from the zip; `LICENSE` (MIT, same text as the other Squizz addons) and
