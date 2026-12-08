@@ -2,6 +2,14 @@ SquizzTalents - Changelog
 =========================
 
 
+V1.4 (2026-12-08)
+-----------------
+
+Changed:
+
+- Lists patch 12.1.7 only. 12.1.5 is no longer in the game.
+
+
 V1.3 (2026-12-01)
 -----------------
 
