@@ -18,5 +18,6 @@ UI.lua
 ImportExport.lua
 IconPicker.lua
 Settings.lua
+Minimap.lua
 Welcome.lua
 Debug.lua

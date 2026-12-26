@@ -15,6 +15,8 @@ local TOGGLES = {
     { key = "remindUnmapped", label = L["Also remind in content that has no build chosen yet"] },
     { key = "attachToTalents", label = L["Open the loadout window beside Blizzard's talent window"],
         apply = function(on) ns.UI.SetAttachToTalents(on) end },
+    { key = "minimapButton", label = L["Show the minimap button"],
+        apply = function(on) ns.Minimap.SetShown(on) end },
 }
 
 local panel, category, checkboxes, mappingRows = nil, nil, {}, {}

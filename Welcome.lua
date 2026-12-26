@@ -19,6 +19,9 @@ ns.Welcome = Welcome
 -- ADD A NEW ENTRY AS PART OF RELEASING. A version with no entry still shows
 -- the update window, just without bullets.
 local RELEASE_NOTES = {
+    ["1.5"] = {
+        "New minimap button: left-click for your loadouts, right-click for settings, and hover it to see which build is active. You can hide it in the settings.",
+    },
     ["1.3"] = {
         "Ready for patch 12.1.7.",
     },

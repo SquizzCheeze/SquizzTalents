@@ -61,6 +61,7 @@ Load order (`SquizzTalents.toc`):
 | `ImportExport.lua` | `ns.Transfer`: paste/validate/import a talent code, export a build's code |
 | `IconPicker.lua` | Searchable icon grid |
 | `Settings.lua` | Canvas page under Options > AddOns (toggles + mapping list) |
+| `Minimap.lua` | `ns.Minimap` (V1.5): own minimap button, no library. Left = `UI.Toggle`, right = `Settings.Open`, drag saves `settings.minimapAngle`; the tooltip and icon show the active entry (`Sources.Annotate`, refreshed out of combat on talent/spec events). Off via `settings.minimapButton` |
 | `Welcome.lua` | First-run greeting and per-version release notes |
 | `Debug.lua` | `/sqt debug` copyable dump |
 

@@ -2,6 +2,16 @@ SquizzTalents - Changelog
 =========================
 
 
+V1.5
+----
+
+New:
+
+- Minimap button (suggested by Xeptor): left-click opens or closes the
+  loadout window, right-click opens the settings, and the tooltip shows the
+  build you have active. It wears the active build's icon. Drag it to move
+  it around the minimap, or hide it in the settings.
+
 V1.4 (2026-12-08)
 -----------------
 
@@ -9,14 +19,12 @@ Changed:
 
 - Lists patch 12.1.7 only. 12.1.5 is no longer in the game.
 
-
 V1.3 (2026-12-01)
 -----------------
 
 Changed:
 
 - Ready for patch 12.1.7.
-
 
 V1.2 (2026-09-29)
 -----------------
@@ -32,7 +40,6 @@ New:
   combat data: from the boss you target (matched against the Encounter
   Journal) or the one you just wiped on; a kill clears it until you target
   the next one. Turn the boss reminders off in Settings if you prefer.
-
 
 V1.1 (2026-09-22)
 -----------------
@@ -53,7 +60,6 @@ Fixed:
   delve. Builds are now matched on the talents you actually picked, not on
   the exact text of the talent string, which also records talents the game
   hands out for free.
-
 
 V1.0 (2026-09-21)
 -----------------
