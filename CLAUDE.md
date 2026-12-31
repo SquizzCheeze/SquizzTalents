@@ -16,8 +16,9 @@ a reminder on entering content when the active build isn't the one chosen for it
 - Folder / TOC / SavedVariable: `SquizzTalents` / `SquizzTalents.toc` / `SquizzTalentsDB`
 - Slash: `/sqt` and `/squizztalents`
 - Repo: https://github.com/SquizzCheeze/SquizzTalents — CurseForge project **1705647**
-- **No libraries at all.** Keep it that way unless the user agrees to one (the
-  original brief said "ask before adding dependencies").
+- **Libraries: only the minimap button's** (Libs/: LibStub, CallbackHandler,
+  LibDataBroker, LibDBIcon; user-approved 2026-12-31 so minimap button bags such
+  as Leatrix Plus collect it). Ask before adding any other dependency.
 - Built from scratch on 2026-09-21 and shipped as V1.0 the same day. The 0.x
   versions were development builds and never shipped. Latest: **V1.2
   (2026-09-29, per-boss builds)** -- shipped before it could be tried in a raid,
@@ -61,7 +62,7 @@ Load order (`SquizzTalents.toc`):
 | `ImportExport.lua` | `ns.Transfer`: paste/validate/import a talent code, export a build's code |
 | `IconPicker.lua` | Searchable icon grid |
 | `Settings.lua` | Canvas page under Options > AddOns (toggles + mapping list) |
-| `Minimap.lua` | `ns.Minimap` (V1.5): own minimap button, no library. Left = `UI.Toggle`, right = `Settings.Open`, drag saves `settings.minimapAngle`; the tooltip and icon show the active entry (`Sources.Annotate`, refreshed out of combat on talent/spec events). Off via `settings.minimapButton` |
+| `Minimap.lua` | `ns.Minimap` (V1.5): minimap button, on LibDBIcon since V1.6 (a hand-made one showed blank in Leatrix Plus's bag). Left = `UI.Toggle`, right = `Settings.Open`, position in `settings.minimapIcon` (LibDBIcon's table; the old `minimapAngle` carries over once); the tooltip and icon show the active entry (`Sources.Annotate`, refreshed out of combat on talent/spec events). Off via `settings.minimapButton` |
 | `Welcome.lua` | First-run greeting and per-version release notes |
 | `Debug.lua` | `/sqt debug` copyable dump |
 

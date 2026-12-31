@@ -36,7 +36,7 @@ reminder when your build doesn't match the content you just entered.
   that boss, and after a wipe
 - Never interrupts an active key, and waits for combat to end
 
-No libraries and no combat data: everything works on your own talent data, out of combat.
+No combat data: everything works on your own talent data, out of combat.
 
 ## Installing
 

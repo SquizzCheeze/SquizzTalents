@@ -2,6 +2,14 @@ SquizzTalents - Changelog
 =========================
 
 
+V1.6
+-----------------
+
+- The minimap button is now a standard LibDBIcon button, so minimap button
+  bags (Leatrix Plus, Squizzumables and others) collect it properly instead
+  of showing a blank "custom button".
+
+
 V1.5 (2026-12-27)
 -----------------
 

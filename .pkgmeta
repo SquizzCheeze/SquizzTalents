@@ -31,6 +31,7 @@ ignore:
   - README.md
   - .luacheckrc
 
-# No libraries at all, so there is nothing to check out and no
+# Libraries are checked in (Libs/, the minimap button's), so there is nothing to
+# check out, and no
 # separate no-libraries package to build.
 enable-nolib-creation: no
