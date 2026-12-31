@@ -19,6 +19,9 @@ ns.Welcome = Welcome
 -- ADD A NEW ENTRY AS PART OF RELEASING. A version with no entry still shows
 -- the update window, just without bullets.
 local RELEASE_NOTES = {
+    ["1.6"] = {
+        "The minimap button now works with minimap button bags (Leatrix Plus, Squizzumables and others) instead of showing as a blank button.",
+    },
     ["1.5"] = {
         "New minimap button: left-click for your loadouts, right-click for settings, and hover it to see which build is active. You can hide it in the settings.",
     },

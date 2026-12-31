@@ -2,7 +2,7 @@ SquizzTalents - Changelog
 =========================
 
 
-V1.6
+V1.6 (2026-12-31)
 -----------------
 
 - The minimap button is now a standard LibDBIcon button, so minimap button
