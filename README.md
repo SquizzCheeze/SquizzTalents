@@ -79,6 +79,7 @@ If you enjoy using SquizzTalents, consider supporting development on
 - **[DPS Report](https://www.curseforge.com/projects/1504877)** — a lightweight damage meter with spell breakdowns and an end-of-key MVP summary
 - **[Avatar Continued](https://www.curseforge.com/projects/1533608)** — your character model on screen as part of your UI
 - **[KSLBestDungeon](https://www.curseforge.com/projects/1599575)** — ranks Mythic+ dungeons by how many of your KeystoneLoot favorites drop there
+- **[SquizzHood: Housing Companion](https://www.curseforge.com/projects/1922706)** — every neighbourhood endeavour in one window, one-click visits, and a decor shopping list that routes you to the vendor
 
 ## License
 
