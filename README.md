@@ -66,6 +66,12 @@ Requires WoW Retail 12.1 (interface 120100). Nothing else to install.
 Please open an [issue](../../issues). For a reminder that fires when it shouldn't (or doesn't
 when it should), the `/sqt debug` report is the most useful thing you can include.
 
+## Credits
+
+- The minimap button was **Xeptor**'s suggestion.
+- Bundled libraries: LibStub, CallbackHandler-1.0, LibDataBroker-1.1 and
+  LibDBIcon-1.0, each under its own licence.
+
 ## Support
 
 If you enjoy using SquizzTalents, consider supporting development on
